@@ -1,0 +1,10 @@
+C:\Users\musta\Desktop\KeyLOgger\SpeechToText\SpeechToText\bin\Debug\SpeechToText.exe.config
+C:\Users\musta\Desktop\KeyLOgger\SpeechToText\SpeechToText\bin\Debug\SpeechToText.exe
+C:\Users\musta\Desktop\KeyLOgger\SpeechToText\SpeechToText\bin\Debug\SpeechToText.pdb
+C:\Users\musta\Desktop\KeyLOgger\SpeechToText\SpeechToText\obj\Debug\SpeechToText.csproj.AssemblyReference.cache
+C:\Users\musta\Desktop\KeyLOgger\SpeechToText\SpeechToText\obj\Debug\SpeechToText.Form1.resources
+C:\Users\musta\Desktop\KeyLOgger\SpeechToText\SpeechToText\obj\Debug\SpeechToText.Properties.Resources.resources
+C:\Users\musta\Desktop\KeyLOgger\SpeechToText\SpeechToText\obj\Debug\SpeechToText.csproj.GenerateResource.cache
+C:\Users\musta\Desktop\KeyLOgger\SpeechToText\SpeechToText\obj\Debug\SpeechToText.csproj.CoreCompileInputs.cache
+C:\Users\musta\Desktop\KeyLOgger\SpeechToText\SpeechToText\obj\Debug\SpeechToText.exe
+C:\Users\musta\Desktop\KeyLOgger\SpeechToText\SpeechToText\obj\Debug\SpeechToText.pdb
